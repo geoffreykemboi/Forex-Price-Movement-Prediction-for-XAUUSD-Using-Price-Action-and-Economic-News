@@ -1,0 +1,2 @@
+# Forex-Price-Movement-Prediction-for-XAUUSD-Using-Price-Action-and-Economic-News
+Project Overview This project aims to predict XAUUSD (Gold) price movements by combining MT5 price action data with Forex Factory economic events. We will leverage machine learning techniques to forecast market trends and provide actionable insights for traders. We need to develop a machine learning model that predicts short-term price movement.
